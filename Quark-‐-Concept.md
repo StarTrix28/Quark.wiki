@@ -9,6 +9,6 @@ Feel free to suggest any ideas for items, features, even whole new ItemCategory.
 Now there are these ideas that are planed:\
  - Magic
  - Fluids
- - Addons Extensions 
+ - Addons Extensions \
 When some NestedCategory is finalized it doesn't mean that it's done. There may be some updates to them, but not as packed as when they were in development.\
 Every large version (meaning X) will be ported to as many versions as posible.\
