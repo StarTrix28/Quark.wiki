@@ -1,1 +1,2 @@
-Welcome to the Quark wiki!
+# Welcome to the Quark wiki!
+
