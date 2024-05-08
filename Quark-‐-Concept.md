@@ -1,9 +1,9 @@
 Hi the basic concept of this slimefun addons is to be massive and really community powered.\
 Numbering system of this project is based pretty much like this:\
 ###  X.Y.Z
- X - Main Version update. This means a new full version of this plugin is out.\
+ X - Main Version update. This means a new full version of this plugin is out. Only one thats Survival\
  Y - Larger Update. For example: new items (like 5), new Complex Machine and etc...\
- Z - just tweaks.\
+ Z - mostly tweaks.\
 This scheme is not constant (as it was shown in past) but it's mostly accurate.\
 Feel free to suggest any ideas for items, features, even whole new ItemCategory.\
 Now there are these ideas that are planed:
